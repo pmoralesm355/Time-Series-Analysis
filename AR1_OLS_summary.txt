@@ -1,0 +1,25 @@
+                                 OLS Regression Results                                
+=======================================================================================
+Dep. Variable:                      y   R-squared (uncentered):                   0.426
+Model:                            OLS   Adj. R-squared (uncentered):              0.423
+Method:                 Least Squares   F-statistic:                              146.9
+Date:                Fri, 31 Oct 2025   Prob (F-statistic):                    1.18e-25
+Time:                        17:43:59   Log-Likelihood:                         -267.19
+No. Observations:                 199   AIC:                                      536.4
+Df Residuals:                     198   BIC:                                      539.7
+Df Model:                           1                                                  
+Covariance Type:            nonrobust                                                  
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+x1             0.6527      0.054     12.121      0.000       0.547       0.759
+==============================================================================
+Omnibus:                        0.829   Durbin-Watson:                   2.008
+Prob(Omnibus):                  0.661   Jarque-Bera (JB):                0.692
+Skew:                           0.144   Prob(JB):                        0.707
+Kurtosis:                       3.025   Cond. No.                         1.00
+==============================================================================
+
+Notes:
+[1] R² is computed without centering (uncentered) since the model does not contain a constant.
+[2] Standard Errors assume that the covariance matrix of the errors is correctly specified.
